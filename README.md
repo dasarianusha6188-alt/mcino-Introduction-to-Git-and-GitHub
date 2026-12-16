@@ -22,4 +22,4 @@ Usage:
 
 Run the simple-interest.sh script and enter the principal amount, rate of interest, and time period.
 
-© 2022 XYZ, Inc.
+© 2023 XYZ, Inc.
